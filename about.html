@@ -1,0 +1,209 @@
+<!-- 宣告網頁文件是HTML5格式 -->
+<!doctype html>
+<!-- 網頁所屬地區語言 -->
+<html lang="zh-Hant-TW">
+  <!-- 檔頭、SEO/GEO/AEO -->
+  <head>
+    <!-- 文字編碼 -->
+    <meta charset="utf-8">
+    <!-- RWD響應式網站 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- 網頁作者(擁有者)，品牌名稱 -->
+    <meta name="author" content="">
+    <!-- 網頁描述，網頁內容濃縮，可透過ChatGPT協助生成 -->
+    <meta name="description" content="葉眠以森林系美學結合寵物植葬、樹葬與藝術療癒，陪伴飼主溫柔告別毛孩，將思念安放於自然與日常之中。">
+    <!-- 網頁編輯器 -->
+    <meta name="generator" content="Visual Studio Code">
+    <!-- 網頁關鍵字，網頁內容提取，可透過ChatGPT協助生成 -->
+    <meta name="keywords" content="葉眠,寵物殯葬,寵物後事,寵物告別,寵物過世,毛孩告別,毛孩紀念,寵物植葬,寵物樹葬,室內植葬,居家樹葬,生命藝術體驗營,微光森林,森之流轉,森林系美學,自然植栽,藝術療癒,手作紀念,寵物紀念品,生命禮儀,寵物生命禮儀,寵物喪親,心靈支持,情感安放,陪伴延續,尊重生命,永續殯葬,環保殯葬,彰化寵物殯葬,鹿港寵物殯葬">
+    <!-- favicon品牌Logo 第一行針對IE瀏覽器-->
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="" type=image/x-icon>
+    <!-- 網頁標題，包含網站名稱和網頁名稱 -->
+    <title>葉眠-首頁</title>
+    <!-- bootstrap雲端CSS外部檔 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- 自訂的CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- GA追蹤碼 -->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NH8MZYXB9D"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-NH8MZYXB9D');
+    </script>
+    <script>
+    window.addEventListener("scroll", function () {
+      const nav = document.querySelector(".site-header");
+      if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+      } else {
+        nav.classList.remove("scrolled");
+      }
+    });
+    </script>  
+    </head>
+  <!-- 網頁文本 -->
+  <body class="bg-color-beige">
+  <header class="site-header fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-yemian">
+      <div class="container">
+
+        <a class="navbar-brand brand-area" href="index.html">
+          <img src="images/Logo/PM_WT.png" alt="葉眠 Logo" class="brand-logo">
+          <div class="brand-copy">
+            <span class="brand-name">葉眠</span>
+            <span class="brand-subtitle">Pet Memory</span>
+          </div>
+        </a>
+
+        <button class="navbar-toggler custom-toggler" type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto nav-main">
+            <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+            <li class="nav-item"><a class="nav-link active" href="about.html">關於品牌</a></li>
+            <li class="nav-item"><a class="nav-link" href="concept.html">品牌理念</a></li>
+            <li class="nav-item"><a class="nav-link" href="products.html">產品系列</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">聯繫我們</a></li>
+          </ul>
+
+          <div class="nav-action">
+            <a href="contact.html" class="btn-reserve">預約諮詢</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+    <main>
+    <!-- 輪播圖外層 -->
+      <div id="carouselExampleIndicators" class="carousel slide">
+        <!-- 指示器 -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <!-- <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide "></button> -->
+        </div>
+        <!-- 輪播圖片 -->
+        <div class="carousel-inner">
+          <div class="carousel-item active position-relative">
+            <img src="images/index/benner1.webp" class="d-block w-100" alt="葉眠寵物紀念服務形象圖，金毛犬安睡於溫暖自然空間，搭配骨灰罐、植栽與燭光，象徵愛與陪伴的延續" title="葉眠寵物紀念服務形象圖，金毛犬安睡於溫暖自然空間，搭配骨灰罐、植栽與燭光，象徵愛與陪伴的延續" aria-label="葉眠寵物紀念服務形象圖，金毛犬安睡於溫暖自然空間，搭配骨灰罐、植栽與燭光，象徵愛與陪伴的延續">
+          </div>
+          <div class="hero-overlay">
+              <p>讓思念，在自然中延續</p>
+              <a href="contact.html" class="hero-btn">預約諮詢</a>
+          </div>          
+        </div>
+        <!-- 控制器 -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+      </button>
+      </div>      
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="card mt-4">
+              <img src="images/about/yemian-brand-philosophy.webp" class="card-img-top" alt="葉眠品牌理念形象圖，透過寵物生命紀念、自然植葬與療癒陪伴服務，傳達讓愛在自然中延續的品牌精神" title="葉眠品牌理念形象圖，透過寵物生命紀念、自然植葬與療癒陪伴服務，傳達讓愛在自然中延續的品牌精神" aria-label="葉眠品牌理念形象圖，透過寵物生命紀念、自然植葬與療癒陪伴服務，傳達讓愛在自然中延續的品牌精神">
+              <div class="card-body">
+                <h2 class=""><i class="" style="font-size:2rem;;vertical-align: text-bottom;"></i>品牌理念</h2>
+                <p>葉眠的誕生，來自於一個很單純的想法：當毛孩離開時，牠不應該只被匆忙送別，也不應該只留下難以承受的空缺。對許多飼主來說，寵物早已不只是生活中的陪伴，而是家人，是每天回家時等待自己的身影，也是生活裡最安靜卻最真實的依靠。因此，我們希望重新設計「告別」這件事，讓它不再只有悲傷與沉重，而能多一點溫柔、多一點安放的空間。<br>
+                葉眠以森林系美學、自然植栽與藝術療癒作為品牌核心，將思念轉化為可以照顧、可以凝視、也可以長久陪伴的形式。生命或許會離開熟悉的樣子，但愛不會因此消失。透過植葬、樹葬與手作紀念，飼主能親手參與這段轉化的過程，把難以說出口的想念，慢慢放進土壤、植物與日常生活之中。葉眠希望陪伴每一位飼主慢慢走過失去，讓曾經的陪伴不被時間帶走，而是以另一種安靜而溫柔的方式，繼續留在身邊。</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card mt-4">
+              <img src="images/about/Experience-Camp.webp" class="card-img-top" alt="葉眠服務內容形象圖，飼主在花園中參與生命藝術體驗營，透過手作植栽、書寫與紀念儀式，完成寵物告別陪伴與思念整理" title="葉眠服務內容形象圖，飼主在花園中參與生命藝術體驗營，透過手作植栽、書寫與紀念儀式，完成寵物告別陪伴與思念整理" aria-label="葉眠服務內容形象圖，飼主在花園中參與生命藝術體驗營，透過手作植栽、書寫與紀念儀式，完成寵物告別陪伴與思念整理">
+              <div class="card-body">
+                <h2 class=""></i>服務內容</h2>
+                <p>葉眠提供的不是單一的後事處理，而是依照飼主的狀態與需求，陪伴完成一段較完整的告別。從第一次諮詢開始，我們會先了解毛孩的情況、飼主希望保留的記憶，以及適合的紀念方式，再協助安排後續流程，讓飼主在慌亂中仍能知道下一步該怎麼走。<br>
+                服務內容包含「生命藝術體驗營」、「微光森林室內植葬藝品」與「森之流轉樹葬套組」。「生命藝術體驗營」讓飼主透過手作、拼貼、書寫與植栽儀式，把想念整理成看得見的作品；「微光森林」適合居住在都會空間的飼主，將紀念盆器與室內植物結合，讓陪伴回到日常生活；「森之流轉」則以可降解葬罐與生命種子為核心，讓毛孩回歸土地，在自然循環中延續存在。<br>
+                葉眠也提供紀念物件製作與後續關懷，讓告別不只是當下的一場儀式，而是能慢慢安放思念的過程。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card mt-4">
+              <img src="images/about/pet-memory-consultation.webp" class="card-img-top" alt="葉眠聯絡方式形象圖，專人提供寵物紀念服務諮詢，協助飼主了解寵物告別流程、植葬紀念與後續關懷" title="葉眠聯絡方式形象圖，專人提供寵物紀念服務諮詢，協助飼主了解寵物告別流程、植葬紀念與後續關懷" aria-label="葉眠聯絡方式形象圖，專人提供寵物紀念服務諮詢，協助飼主了解寵物告別流程、植葬紀念與後續關懷">
+              <div class="card-body">
+                <h2 class=""><i class="material-icons" style="font-size:2rem;color:rgb(39, 102, 229); vertical-align: text-bottom;">
+                  
+                </i>聯絡方式</h2>
+                <p class="card-text">若您正在為毛孩的離開做準備，或正面對突如其來的告別，葉眠願意在第一時間陪您整理眼前的事。您可以透過下列與我們聯繫，再依狀況為您選擇適合毛 我們會先了解目前狀況，再依需求說明適合的服務方式與後續流程。<br>
+                不論是想詢問植葬、樹葬、生命藝術體驗營，或只是需要有人協助釐清下一步，我們都會以溫和清楚的方式回覆。葉眠希望每一次聯繫，都不是匆促的安排，而是一段被好好聆聽的開始。<br>
+                服務專線：0800-XXX-XXX
+                <br>電子信箱：yemian.studio@gmail.com
+                <br>官方 LINE：@yemian
+                <br>服務時間：週一至週日 09:00－20:00
+                <br>生命藝術館：505 彰化縣鹿港鎮中正路 588 號
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card mt-4">
+              <img src="images/about/yemian-brand-promise.webp" class="card-img-top" alt="葉眠品牌承諾形象圖，飼主手捧寵物紀念植栽，象徵以尊重、療癒與永續陪伴毛孩告別，妥善保存思念與回憶" title="葉眠品牌承諾形象圖，飼主手捧寵物紀念植栽，象徵以尊重、療癒與永續陪伴毛孩告別，妥善保存思念與回憶" aria-label="葉眠品牌承諾形象圖，飼主手捧寵物紀念植栽，象徵以尊重、療癒與永續陪伴毛孩告別，妥善保存思念與回憶">
+              <div class="card-body">
+                <h2 class=""><i class="material-icons" style="font-size:2rem;color:rgb(39, 102, 229);vertical-align: text-bottom;">
+                  
+                </i>品牌承諾</h2>
+                <p>葉眠相信，每一段陪伴都值得被好好記得，也值得被慎重對待。面對毛孩離開的時刻，飼主需要的往往不只是流程上的協助，更是一份能理解心情、願意慢慢陪伴的支持。因此，葉眠承諾在每一次服務中，都以尊重、療癒與永續作為出發點，讓告別不只是結束，而是一段重新安放情感的過程。<br>
+                我們重視每一個細節，從諮詢時的溝通、紀念方式的選擇，到植栽、葬罐、手作物件與後續關懷，都希望保有溫度與真誠。葉眠不會用制式方式處理每一段生命，因為每隻毛孩與飼主之間的故事都不一樣。有些陪伴很長，有些相遇很短，但只要曾經被深深愛過，就值得擁有溫柔的告別。我們希望成為那個在最難開口、最不知所措的時候，能被信任的陪伴者。讓思念不必被急著放下，而是能被妥善保存，慢慢長成新的日常，也讓愛在往後的日子裡，以另一種方式繼續存在。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="">
+      </div>
+
+      <footer class="container">
+        <p>葉眠 &copy; 2026</p>
+      </footer>    
+    
+    
+    
+    </main>
+    
+    
+    <!-- Bootstrap雲端JS外部檔 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+      const faders = document.querySelectorAll('.fade-up');
+
+      const appearOptions = {
+        threshold: 0.2
+      };
+
+      const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        });
+      }, appearOptions);
+
+      faders.forEach(fader => {
+        appearOnScroll.observe(fader);
+      });
+    </script>
+  </body>
+</html>
